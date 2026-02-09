@@ -1,0 +1,60 @@
+﻿! Custom Chinese-Related Blocklist - 2025-10-15
+! This list is intended to block major Chinese digital platforms, associated infrastructure, and domains.
+
+# Core Platforms / Social Media / Content
+||tiktok.com^
+||bytedance.com^
+||wechat.com^
+||qq.com^
+||weibo.com^
+||douyin.com^
+||kuaishou.com^
+||bilibili.com^
+||baidu.com^
+||sogou.com^
+||qzone.cc^
+||renren.com^
+
+# E-commerce / Retail / Supply Chain / Payments
+||alibaba.com^
+||aliexpress.com^
+||alipay.com^
+||taobao.com^
+||tmall.com^
+||jd.com^
+||pinduoduo.com^
+||shein.com^
+||temu.com^
+||sf-express.com^
+
+# Technology / Hardware / Surveillance
+||hikvision.com^
+||dahuasecurity.com^
+||huawei.com^
+||zte.com.cn^
+||lenovo.com^
+||xiaomi.com^
+||oppo.com^
+||vivo.com^
+||iflytek.com^
+||sensetime.com^
+||megvii.com^
+||tp-link.com^
+||tencent.com^
+
+# News / State Media
+||xinhuanet.com^
+||people.cn^
+||cctv.com^
+||globaltimes.cn^
+||chinadaily.com.cn^
+||guancha.cn^
+
+# Common Chinese TLDs (Block ALL .cn - Use with Extreme Caution)
+! Blocking an entire TLD is an extremely aggressive action that will break many legitimate sites.
+! Only uncomment the lines below if you are certain you want to block virtually all Chinese domains.
+
+! ||*.cn^
+! ||*.com.cn^
+! ||*.net.cn^
+! ||*.org.cn^
